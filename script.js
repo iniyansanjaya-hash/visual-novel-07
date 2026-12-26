@@ -6,7 +6,7 @@ const story = {
     bg: "linear-gradient(180deg, #10141d 0%, #1c222d 60%, #0d0f14 100%)",
     bgImage: "",
     sprite: "",
-    speaker: "Narator",
+    speaker: "Kamu",
     text: "Malam ini sendu, persis seperti suasana hatiku, benar? Aku sedang gundah namun malam ini sahabatku berulang tahun, aku menyayanginya, aku menyukai nya.",
     next: "scene2"
   },
