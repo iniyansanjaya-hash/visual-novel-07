@@ -15,15 +15,15 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "aku tidak percaya... kamu benar-benar datang dan... kue ulang tahun?^^.",
+    text: "A-Aku tidak percaya... Kamu b-benar-benar datang d-dan... Kue ulang tahun?^^",
     next: "scene3"
   },
   scene3: {
     bg: "linear-gradient(180deg, #141922 0%, #232a36 60%, #0f1117 100%)",
     bgImage: "",
     sprite: "",
-    speaker: "Narator",
-    text: "Yansa terlihat gembira malam itu ketika kue ukang tahun kecil yang tadi kubawa ada di tangannya, matanya berbinar, aku tersenyum namun dapat dengan jelas kurasakan logan pisau yang ada di sakuku, malam ini aku akan mengakhiri nya, karena monster ini tak seharusnya ada disini.",
+    speaker: "Kamu",
+    text: "Yansa terlihat gembira malam ini apalagi tatkala kini kue ulang tahun kecil yang tadi kubawa ada di tangannya, matanya berbinar, aku tersenyum namun dapat dengan jelas kurasakan logam pisau yang ada di sakuku, malam ini aku akan mengakhirinya, karena monster ini tidak semestinya berada disini.",
     choices: [
       { text: "\"Selamat ulang tahun, Yansa. Kamu... senang?\"", target: "bertanya" },
       { text: "\"Kamu bukan Yansa, kan?\"", target: "curiga" }
@@ -34,7 +34,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "Apakah itu penting? Konsep ulang tahun bagi para manusia, seharusnya kau membawa hadiah untukku.",
+    text: "Tentu saja! M-Mana hadiahku? Konsep u-ulang tahun bagi para manusia, seharusnya k-k-kau juga membawa h-hadiah untukku malam ini selain kue dan... pisau disakumu.",
     next: "scene4"
   },
   curiga: {
@@ -42,7 +42,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "Mana hadiahku? Bukankah kita teman, aku tahu kamu menyukai ku— ah maksudku Yansa, kau menyukainya, dan kurasa aku juga menyukai mu^^",
+    text: "M-memangnya itu penting? Bukankah k-kita teman? aku tahu kamu m-menyukaiku— ah maksudku Y-Yansa, k-kau menyukainya, dan kurasa aku j-j-juga menyukai mu^^",
     next: "scene4"
   },
   scene4: {
@@ -50,7 +50,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "Jadi, haruskah kita tiup lilin ini bersama dan buat permohonan?",
+    text: "Jadi, h-haruskah kita tiup lilin ini b-b-bersama dan buat p-permohonan?",
     next: "end"
   },
   end: {
@@ -58,7 +58,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Sistem",
-    text: "— Akhir Demo. Tap untuk kembali ke Home —",
+    text: "— Senyum Yansa tak kunjung pudar bahkan tatkala angin malam di tepi sungai malam itu meniup mati cahaya jingga dari lilinnya. Akhir Demo  —",
     next: "home"
   }
 };
